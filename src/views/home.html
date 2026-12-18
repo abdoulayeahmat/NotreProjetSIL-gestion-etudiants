@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Page d'accueil du projet collaboratif SIL3 - UATM GASA Formation">
+    <title>Accueil - NotreProjetSIL</title>
+    <link rel="stylesheet" href="../../public/css/home.css">
+</head>
+<body>
+
+    <!-- ==================== EN-TÊTE / NAVIGATION ==================== -->
+    <header class="site-header">
+        <div class="container header-inner">
+            <a href="home.html" class="brand" aria-label="Retour à l'accueil">
+                <span class="brand-mark">SIL3</span>
+                <span class="brand-text">NotreProjetSIL</span>
+            </a>
+
+            <nav class="main-nav" aria-label="Navigation principale">
+                <ul>
+                    <li><a href="home.html" class="active">Accueil</a></li>
+                    <li><a href="#fonctionnalites">Fonctionnalités</a></li>
+                    <li><a href="#workflow">Workflow</a></li>
+                    <li><a href="profile.html">Profil</a></li>
+                </ul>
+            </nav>
+
+            <div class="header-actions">
+                <a href="login.html" class="btn btn-outline">Connexion</a>
+                <a href="#fonctionnalites" class="btn btn-primary">Découvrir</a>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== SECTION HERO (CENTRÉE) ==================== -->
+        <section class="hero">
+            <div class="container hero-content">
+                <span class="badge">🎓 UATM GASA Formation • SIL3 2026-2027</span>
+                <h1>Construisons une application web <span class="highlight">collaborative</span> et moderne.</h1>
+                <p class="hero-lead">
+                    Bienvenue sur <strong>NotreProjetSIL</strong>, la plateforme développée en parallèle par notre équipe.
+                    Chaque membre conçoit une ou plusieurs fonctionnalités clés tout en respectant un workflow Git professionnel.
+                </p>
+                <div class="hero-buttons">
+                    <a href="login.html" class="btn btn-primary btn-lg">Se connecter</a>
+                    <a href="#fonctionnalites" class="btn btn-secondary btn-lg">Voir les modules</a>
+                </div>
+                <ul class="hero-tech" aria-label="Technologies utilisées">
+                    <li>HTML5</li>
+                    <li>CSS3</li>
+                    <li>JavaScript</li>
+                    <li>Git</li>
+                    <li>GitHub</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ==================== BARRE DE STATISTIQUES ==================== -->
+        <section class="stats-section">
+            <div class="container stats-grid">
+                <div class="stat-item">
+                    <strong>5</strong>
+                    <span>Membres actifs</span>
+                </div>
+                <div class="stat-item">
+                    <strong>6</strong>
+                    <span>Modules à développer</span>
+                </div>
+                <div class="stat-item">
+                    <strong>100%</strong>
+                    <span>Travail collaboratif</span>
+                </div>
+                <div class="stat-item">
+                    <strong>Git</strong>
+                    <span>Branches & Pull Requests</span>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION FONCTIONNALITÉS ==================== -->
+        <section id="fonctionnalites" class="section features">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Architecture du projet</span>
+                    <h2>Les fonctionnalités de notre équipe</h2>
+                    <p>Chaque module est développé sur une branche dédiée puis fusionné après relecture.</p>
+                </div>
+
+                <div class="cards-grid">
+                    <article class="card card-featured">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M3 10.5L12 3l9 7.5V20a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1v-9.5z"/>
+                            </svg>
+                        </div>
+                        <h3>Page d'accueil <span class="tag-current">Vous êtes ici</span></h3>
+                        <p>Présentation générale du projet, navigation rapide et vitrine des fonctionnalités.</p>
+                        <div class="card-meta">Membre 1 • home.html & home.css</div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="11" width="18" height="11" rx="2" ry="2"/>
+                                <path d="M7 11V7a5 5 0 0 1 10 0v4"/>
+                            </svg>
+                        </div>
+                        <h3>Formulaire de connexion</h3>
+                        <p>Authentification sécurisée des utilisateurs avec validation dynamique en JavaScript.</p>
+                        <div class="card-meta">Membre 2 • login.html, login.css & login.js</div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/>
+                                <circle cx="12" cy="7" r="4"/>
+                            </svg>
+                        </div>
+                        <h3>Profil utilisateur</h3>
+                        <p>Espace personnel permettant de consulter et gérer les informations du membre connecté.</p>
+                        <div class="card-meta">Membre 3 • profile.html & profile.css</div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <line x1="3" y1="6" x2="21" y2="6"/>
+                                <line x1="3" y1="12" x2="21" y2="12"/>
+                                <line x1="3" y1="18" x2="21" y2="18"/>
+                            </svg>
+                        </div>
+                        <h3>Menu de navigation</h3>
+                        <p>Barre de navigation responsive et dynamique, réutilisable sur l'ensemble du site.</p>
+                        <div class="card-meta">Membre 4 • navbar.html, navbar.css & navbar.js</div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <rect x="3" y="3" width="18" height="18" rx="2"/>
+                                <line x1="3" y1="15" x2="21" y2="15"/>
+                            </svg>
+                        </div>
+                        <h3>Pied de page (Footer)</h3>
+                        <p>Informations de copyright, liens utiles et structuration basse de l'interface.</p>
+                        <div class="card-meta">Membre 5 • footer.html & footer.css</div>
+                    </article>
+
+                    <article class="card">
+                        <div class="card-icon">
+                            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                                <circle cx="12" cy="12" r="10"/>
+                                <line x1="12" y1="8" x2="12" y2="12"/>
+                                <line x1="12" y1="16" x2="12.01" y2="16"/>
+                            </svg>
+                        </div>
+                        <h3>Page d'erreur 404</h3>
+                        <p>Gestion élégante des pages introuvables pour guider l'utilisateur vers l'accueil.</p>
+                        <div class="card-meta">Membre 5 • 404.html & 404.css</div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SECTION WORKFLOW GIT ==================== -->
+        <section id="workflow" class="section workflow">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-tag">Méthodologie</span>
+                    <h2>Notre workflow collaboratif</h2>
+                    <p>Un processus simple en 6 étapes pour éviter les conflits et garantir un code propre.</p>
+                </div>
+
+                <ol class="steps-grid">
+                    <li class="step">
+                        <span class="step-number">01</span>
+                        <h4>Créer une branche</h4>
+                        <p>Une branche dédiée par fonctionnalité à partir de <code>main</code>.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-number">02</span>
+                        <h4>Développer</h4>
+                        <p>Écrire le code et effectuer des commits réguliers et clairs.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-number">03</span>
+                        <h4>Pousser sur GitHub</h4>
+                        <p>Envoyer la branche distante sur le dépôt partagé.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-number">04</span>
+                        <h4>Pull Request</h4>
+                        <p>Ouvrir une demande de fusion vers la branche principale.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-number">05</span>
+                        <h4>Review</h4>
+                        <p>L'équipe relit le code et vérifie la qualité ainsi que l'absence de conflits.</p>
+                    </li>
+                    <li class="step">
+                        <span class="step-number">06</span>
+                        <h4>Fusionner</h4>
+                        <p>Intégrer proprement le travail validé dans <code>main</code>.</p>
+                    </li>
+                </ol>
+            </div>
+        </section>
+
+        <!-- ==================== BANNIÈRE D'APPEL À L'ACTION ==================== -->
+        <section class="cta-section">
+            <div class="container cta-box">
+                <div>
+                    <h2>Prêt à tester l'application ?</h2>
+                    <p>Accédez dès maintenant à votre espace personnel via le formulaire de connexion.</p>
+                </div>
+                <div class="cta-actions">
+                    <a href="login.html" class="btn btn-light btn-lg">Aller à la connexion</a>
+                    <a href="profile.html" class="btn btn-outline-light btn-lg">Voir mon profil</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== PIED DE PAGE PROVISOIRE ==================== -->
+    <footer class="site-footer">
+        <div class="container footer-inner">
+            <p>&copy; 2026-2027 — <strong>UATM GASA Formation</strong> | Génie Logiciel - SIL3</p>
+            <p class="footer-sub">Projet collaboratif Git & GitHub — Équipe de 5 membres</p>
+        </div>
+    </footer>
+
+</body>
+</html>
