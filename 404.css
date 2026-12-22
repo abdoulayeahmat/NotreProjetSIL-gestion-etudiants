@@ -1,0 +1,30 @@
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #f4f8fb;
+  color: #1b4f72;
+  font-family: Arial, Helvetica, sans-serif;
+  text-align: center;
+}
+.erreur { padding: 1.5rem; }
+.code {
+  margin: 0;
+  font-size: clamp(6rem, 25vw, 12rem);
+  font-weight: bold;
+  line-height: 1;
+  color: #2874a6;
+}
+h1 { margin: 0.5rem 0; }
+.bouton {
+  display: inline-block;
+  margin-top: 1rem;
+  padding: 0.8rem 1.5rem;
+  background: #1b4f72;
+  color: #fff;
+  text-decoration: none;
+  border-radius: 6px;
+}
+.bouton:hover, .bouton:focus { background: #2874a6; }
